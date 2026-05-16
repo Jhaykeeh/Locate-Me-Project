@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/topview"
+    android:padding="24dp"
+    tools:context=".GameOverActivity">
+
+    <TextView
+        android:id="@+id/game_over_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Game Over!"
+        android:textStyle="bold"
+        android:textSize="36sp"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <TextView
+        android:id="@+id/final_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Score: 0"
+        android:textSize="36sp"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/game_over_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Return to Dashboard Button -->
+    <Button
+        android:id="@+id/btn_dashboard"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="Return to Dashboard"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:background="@drawable/rounded_background"
+        app:layout_constraintTop_toBottomOf="@id/final_score"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="200dp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

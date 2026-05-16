@@ -1,0 +1,108 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#ffe8b5"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/our_team_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LocateMe Developers"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textColor="#000000"/>
+
+    <ImageView
+        android:id="@+id/judd"
+        android:layout_width="144dp"
+        android:layout_height="144dp"
+        android:src="@drawable/judd"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="center" />
+
+    <TextView
+        android:id="@+id/juddname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Judd Kristoffer Mayuela"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/juddyear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BSIT 2nd Year"
+        android:textSize="16sp"
+        android:layout_marginTop="4dp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/juddfunfact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Octopuses have three hearts and blue blood!"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+
+
+    <ImageView
+        android:id="@+id/josh"
+        android:layout_width="144dp"
+        android:layout_height="190dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/joshcrop" />
+
+    <TextView
+        android:id="@+id/joshname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="John Joshua Meñez"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/joshyear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BSIT 2nd Year"
+        android:textSize="16sp"
+        android:layout_marginTop="4dp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/joshfunfact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bananas are berries, but strawberries aren’t!"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/back"
+        android:layout_width="120dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="16dp"
+        android:text="Back"
+        android:textColor="#000000"
+        android:textSize="14sp"
+        android:padding="8dp"
+        android:background="@drawable/btn_wood_style"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:layout_marginBottom="16dp" />
+
+</LinearLayout>
